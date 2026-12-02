@@ -18,6 +18,14 @@ function Block({ title, children }) {
 
 export default function CaseStudy({ project, onClose }) {
   const cs = project.caseStudy;
+  const label = {
+    dataPreparation: "Data Preparation",
+    modelDevelopment: "Model Development",
+    dashboard: "Dashboard",
+    insights: "Key Insights",
+    repo: "Notebooks, Excel workbooks, dashboard, screenshots, saved model and the business requirements document are available on GitHub.",
+    ...cs.labels,
+  };
   const [lightbox, setLightbox] = useState(null);
   const lightboxOpen = useRef(false);
   const [dashboard, ...screens] = project.shots;
@@ -62,7 +70,7 @@ export default function CaseStudy({ project, onClose }) {
               </div>
             </Block>
 
-            <Block title="Data Preparation">
+            <Block title={label.dataPreparation}>
               <ul className="feat case-list">
                 {cs.dataPreparation.map((p) => (
                   <li key={p}>{p}</li>
@@ -70,7 +78,7 @@ export default function CaseStudy({ project, onClose }) {
               </ul>
             </Block>
 
-            <Block title="Model Development">
+            <Block title={label.modelDevelopment}>
               <ul className="feat case-list">
                 {cs.modelDevelopment.map((p) => (
                   <li key={p}>{p}</li>
@@ -78,7 +86,7 @@ export default function CaseStudy({ project, onClose }) {
               </ul>
             </Block>
 
-            <Block title="Dashboard">
+            <Block title={label.dashboard}>
               <button
                 type="button"
                 className="cert-shot case-shot"
@@ -121,7 +129,7 @@ export default function CaseStudy({ project, onClose }) {
               </div>
             </Block>
 
-            <Block title="Key Insights">
+            <Block title={label.insights}>
               <ul className="feat case-list">
                 {cs.insights.map((p) => (
                   <li key={p}>{p}</li>
@@ -130,14 +138,16 @@ export default function CaseStudy({ project, onClose }) {
             </Block>
 
             <Block title="GitHub Repository">
-              <p>
-                Notebooks, Excel workbooks, dashboard, screenshots, saved model and the
-                business requirements document are available on GitHub.
-              </p>
+              <p>{label.repo}</p>
               <div className="btns">
                 <a className="btn primary" href={project.github} {...ext}>
                   <GitHubIcon /> View Repository
                 </a>
+                {project.live && (
+                  <a className="btn" href={project.live} {...ext}>
+                    Live App ↗
+                  </a>
+                )}
               </div>
             </Block>
           </div>

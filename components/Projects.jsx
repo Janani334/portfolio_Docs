@@ -145,13 +145,14 @@ function TiltCard({ className, children }) {
   );
 }
 
-const tools = ["All", "Excel", "SQL", "Power BI", "Python", "Machine Learning"];
+const tools = ["All", "Gen AI", "Excel", "SQL", "Power BI", "Python", "Machine Learning"];
 const toolNote = {
   Excel: " · final dashboard",
   SQL: " · includes ER diagram",
   "Power BI": " · final dashboard",
   Python: " · OOP application",
   "Machine Learning": " · classification model",
+  "Gen AI": " · live web app",
 };
 
 export default function Projects() {
@@ -173,7 +174,7 @@ export default function Projects() {
     <section id="projects">
       <h2 className="title">Projects</h2>
       <p className="sub mono">
-        {`> six data analytics projects + a python project + a machine learning project, click a screenshot to enlarge · ${demoCount} with demo videos`}
+        {`> a gen ai project + six data analytics projects + a python project + a machine learning project, click a screenshot to enlarge · ${demoCount} with demo videos`}
       </p>
       <div className="tabs" role="tablist" aria-label="Filter projects by tool">
         {tools.map((t) => (
@@ -227,6 +228,11 @@ export default function Projects() {
               <a className="btn primary" href={p.github} {...ext}>
                 <GitHubIcon /> GitHub
               </a>
+              {p.live && (
+                <a className="btn" href={p.live} {...ext}>
+                  Live App ↗
+                </a>
+              )}
               {p.caseStudy ? (
                 <button
                   type="button"

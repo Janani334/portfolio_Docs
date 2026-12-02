@@ -1,0 +1,73 @@
+/* Case study dialog for projects with an in-site case study.
+   Scoped to .case-* classes so existing styles are untouched. */
+.case-box {
+  width: min(1100px, 94vw);
+}
+.case-body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 20px 22px 28px;
+  display: grid;
+  gap: 26px;
+}
+.case-block h3 {
+  margin: 0 0 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.case-block > p {
+  margin: 0 0 10px;
+  line-height: 1.7;
+}
+.case-block .btns {
+  margin-top: 6px;
+}
+.case-list li {
+  line-height: 1.6;
+}
+.lightbox .case-body img {
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  animation: none;
+}
+.case-shot {
+  aspect-ratio: auto;
+}
+.case-shot img {
+  height: auto;
+}
+.case-cap {
+  margin-top: 8px;
+  color: var(--moon);
+}
+.lightbox .case-body video {
+  max-height: 70vh;
+}
+.case-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 14px;
+}
+.case-shots figure {
+  margin: 0;
+}
+.case-shots figcaption {
+  margin-top: 6px;
+  color: var(--moon);
+}
+@media (max-width: 760px) {
+  .case-body {
+    padding: 16px 14px 24px;
+  }
+}
+.case-list {
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.case-box .resume-bar {
+  padding-right: 64px;
+}

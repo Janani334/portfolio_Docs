@@ -1,6 +1,6 @@
 [build]
   command = "npm run build"
-  publish = ".next"
+  publish = "out"
 
 # Keep the resume fresh so visitors never get a cached older copy.
 [[headers]]

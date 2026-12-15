@@ -35,17 +35,17 @@ export default function Hero() {
         <h2>{profile.role}</h2>
         <p className="lead">
           M.Sc. Computer Science postgraduate with <b>90.44%</b> and a{" "}
-          <b>6th University Rank Holder</b> at Bharathiar University. I enjoy exploring
-          data, spotting patterns and turning raw information into{" "}
-          <b>meaningful business insights</b>.
+          <b>6th University Rank</b> at Bharathiar University. I am interested in
+          technology, data analytics, AI, and problem-solving.
         </p>
         <p className="lead">
-          Data Analytics Trainee at <b>Anudip Foundation</b> with six hands-on projects in{" "}
-          <b>Microsoft Excel, SQL and Power BI</b>, including FreshMart Sales, HealthPlus
-          Care Database and AeroHome Manufacturing.
+          Completed Data Analytics training at <b>Anudip Foundation</b> from July
+          to November 2026, gaining hands-on experience in{" "}
+          <b>Excel, SQL, Power BI, Python, Machine Learning, and Generative AI</b>,
+          through practical projects.
         </p>
         <p className="mono small">
-          Currently seeking: Junior Data Analyst · Reporting Analyst · BI Analyst roles
+          Currently seeking: Data Analyst · BI Analyst · Python Developer · AI/ML Developer · Generative AI Developer roles
         </p>
         <p className="quote">{profile.quote}</p>
         <div className="btns">

@@ -99,7 +99,7 @@ export default function Contact() {
         </form>
         <div className="card glass links">
           <h3>Let&apos;s connect</h3>
-          <p>Open to Junior Data Analyst, Reporting Analyst and BI Analyst opportunities.</p>
+          <p>Open to entry-level opportunities in Data Analytics, Business Intelligence, Python Development, Machine Learning and Generative AI.</p>
           <a href={`mailto:${profile.email}`}>
             <MailIcon /> {profile.email}
           </a>

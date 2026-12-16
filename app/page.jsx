@@ -16,11 +16,12 @@ import { ResumeButton, ResumeViewer } from "@/components/Resume";
 const aboutChips = [
   ["M.Sc. CS", "90.44% · 2026"],
   ["6th Rank", "Bharathiar University"],
-  ["Data Analytics", "Anudip Foundation · 2026"],
-  ["8 Projects", "Analytics · AI · Python"],
-  ["Technical Skills", "Excel · SQL · Power BI · Python"],
+  ["Data Analytics Trainee", "Anudip Foundation · July-Nov 2026"],
+  ["9 Projects", "Excel · SQL · Power BI · Python · ML · GenAI"],
+  ["Technical Skills", "Excel · SQL · Power BI · Python · ML · GenAI"],
   ["AI & ML", "Machine Learning · Generative AI"],
 ];
+  
 
 const education = [
   [

@@ -7,12 +7,13 @@ import Lightbox from "./Lightbox";
 import Modal from "./Modal";
 import CaseStudy from "./CaseStudy";
 
-function VideoModal({ project, onClose }) {
+
+function VideoModal({ project, src, onClose }) {
   return (
     <Modal label={`${project.title} demo video`} onClose={onClose}>
       <figure className="video-fig">
         <video
-          src={project.video}
+          src={src}
           poster={project.shots[0][0]}
           controls
           autoPlay
@@ -23,7 +24,7 @@ function VideoModal({ project, onClose }) {
         </video>
         <figcaption className="mono small">
           {project.title} · demo walkthrough ·{" "}
-          <a href={project.video} target="_blank" rel="noopener noreferrer">
+          <a href={src} target="_blank" rel="noopener noreferrer">
             open original
           </a>
         </figcaption>
@@ -31,6 +32,7 @@ function VideoModal({ project, onClose }) {
     </Modal>
   );
 }
+
 
 export function Gallery({ shots, title, onOpen }) {
   const [index, setIndex] = useState(0);
@@ -168,7 +170,7 @@ export default function Projects() {
   const closeLightbox = useCallback(() => setLightbox(null), []);
   const closeVideo = useCallback(() => setVideo(null), []);
   const closeCase = useCallback(() => setCaseStudy(null), []);
-  const demoCount = projects.filter((p) => p.video).length;
+  const demoCount = projects.filter((p) => p.video || p.video2).length;
 
   return (
     <section id="projects">
@@ -200,7 +202,7 @@ export default function Projects() {
             <p className="mono tag">
               {p.tool}
               {toolNote[p.tool]}
-              {p.video && " · demo video"}
+              {(p.video || p.video2) && " · demo video"}
             </p>
             <h3>{p.title}</h3>
             <p>{p.summary}</p>
@@ -215,16 +217,29 @@ export default function Projects() {
               ))}
             </div>
             <div className="btns">
+              
               {p.video && (
                 <button
                   type="button"
                   className="btn demo"
-                  onClick={() => setVideo(p)}
+                  onClick={() => setVideo({ project: p, src: p.video })}
                   aria-haspopup="dialog"
                 >
                   <PlayIcon /> Watch Demo
                 </button>
               )}
+
+              {p.video2 && (
+                <button
+                  type="button"
+                  className="btn demo"
+                  onClick={() => setVideo({ project: p, src: p.video2 })}
+                  aria-haspopup="dialog"
+                >
+                  <PlayIcon /> Watch Walkthrough
+                </button>
+              )}
+
               <a className="btn primary" href={p.github} {...ext}>
                 <GitHubIcon /> GitHub
               </a>
@@ -257,7 +272,16 @@ export default function Projects() {
         </a>
       </p>
       {lightbox && <Lightbox key={lightbox.id} state={lightbox} onClose={closeLightbox} />}
-      {video && <VideoModal key={video.id} project={video} onClose={closeVideo} />}
+      
+      {video && (
+        <VideoModal
+          key={video.src}
+          project={video.project}
+          src={video.src}
+          onClose={closeVideo}
+        />
+      )}
+
       {caseStudy && (
         <CaseStudy key={caseStudy.id} project={caseStudy} onClose={closeCase} />
       )}

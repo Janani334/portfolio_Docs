@@ -16,7 +16,7 @@ import { ResumeButton, ResumeViewer } from "@/components/Resume";
 const aboutChips = [
   ["M.Sc. CS", "90.44% · 2026"],
   ["6th Rank", "Bharathiar University"],
-  ["Data Analytics Trainee", "Anudip Foundation · July-Nov 2026"],
+  ["Data Analytics Trainee", "Anudip Foundation · Aug-Nov 2026"],
   ["9 Projects", "Excel · SQL · Power BI · Python · ML · GenAI"],
   ["Technical Skills", "Excel · SQL · Power BI · Python · ML · GenAI"],
   ["AI & ML", "Machine Learning · Generative AI"],
@@ -66,7 +66,7 @@ export default function Page() {
 
       <p>
         I completed my Data Analytics training at Anudip Foundation from
-        July to November 2026, gaining hands-on experience in Excel, SQL,
+        August to November 2026, gaining hands-on experience in Excel, SQL,
         Power BI, Python, Machine Learning, and Generative AI. My experience
         includes data cleaning, preprocessing, analysis, visualization,
         dashboards, database management, predictive modelling, and AI

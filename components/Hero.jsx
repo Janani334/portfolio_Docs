@@ -39,7 +39,7 @@ export default function Hero() {
           technology, data analytics, AI, and problem-solving.
         </p>
         <p className="lead">
-          Completed Data Analytics training at <b>Anudip Foundation</b> from July
+          Completed Data Analytics training at <b>Anudip Foundation</b> from August 
           to November 2026, gaining hands-on experience in{" "}
           <b>Excel, SQL, Power BI, Python, Machine Learning, and Generative AI</b>,
           through practical projects.

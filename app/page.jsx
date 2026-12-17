@@ -17,7 +17,7 @@ const aboutChips = [
   ["M.Sc. CS", "90.44% · 2026"],
   ["6th Rank", "Bharathiar University"],
   ["Data Analytics Trainee", "Anudip Foundation · Aug-Nov 2026"],
-  ["9 Projects", "Excel · SQL · Power BI · Python · ML · GenAI"],
+  ["10 Projects", "Excel · SQL · Power BI · Python · ML · GenAI"],
   ["Technical Skills", "Excel · SQL · Power BI · Python · ML · GenAI"],
   ["AI & ML", "Machine Learning · Generative AI"],
 ];

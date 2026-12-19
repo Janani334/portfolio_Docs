@@ -22,11 +22,11 @@ export default function TrainingExperience() {
                   src={item.logo}
                   alt={`${item.organization} logo`}
                   style={{
-                    height: 64,
+                    height: 90,
                     width: "auto",
                     background: "#fff",
-                    padding: "6px 14px",
-                    borderRadius: 10,
+                    padding: "8px 18px",
+                    borderRadius: 12,
                   }}
                 />
               )}

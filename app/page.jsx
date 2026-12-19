@@ -10,7 +10,8 @@ import Journey from "@/components/Journey";
 import Contact from "@/components/Contact";
 import SiteFooter from "@/components/SiteFooter";
 import RevealObserver from "@/components/RevealObserver";
-import { ResumeButton, ResumeViewer } from "@/components/Resume";
+import { ResumeButton, ResumeViewer } from "@/components/Resume"
+import TrainingExperience from "@/components/TrainingExperience";
 
 
 const aboutChips = [
@@ -137,6 +138,7 @@ export default function Page() {
 
         <Skills />
         <Projects />
+        
         <section id="education">
           <h2 className="title">Education</h2>
           <div className="timeline">
@@ -150,9 +152,13 @@ export default function Page() {
             ))}
           </div>
         </section>
+
+        <TrainingExperience />
+
         <Certifications />
         <Activities />
         <Journey />
+
         <Contact />
       </main>
       <SiteFooter />

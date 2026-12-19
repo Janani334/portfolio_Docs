@@ -8,15 +8,13 @@ export default function TrainingExperience() {
       <div className="timeline">
         {trainingExperience.map((item) => (
           <div className="tl-item card glass" key={item.organization}>
-            <p className="mono tag">{item.duration}</p>
-            <h3>{item.role}</h3>
-
             <div
               style={{
                 display: "flex",
                 alignItems: "center",
-                gap: 12,
-                margin: "8px 0",
+                gap: 18,
+                flexWrap: "wrap",
+                marginBottom: 16,
               }}
             >
               {item.logo && (
@@ -24,15 +22,32 @@ export default function TrainingExperience() {
                   src={item.logo}
                   alt={`${item.organization} logo`}
                   style={{
-                    height: 36,
+                    height: 64,
                     width: "auto",
                     background: "#fff",
-                    padding: "4px 10px",
-                    borderRadius: 8,
+                    padding: "6px 14px",
+                    borderRadius: 10,
                   }}
                 />
               )}
-              <p style={{ margin: 0 }}>{item.organization}</p>
+
+              <div>
+                <h3 style={{ fontSize: "1.6rem", margin: 0 }}>
+                  {item.organization}
+                </h3>
+                <p
+                  style={{
+                    fontSize: "1.15rem",
+                    fontWeight: 600,
+                    margin: "4px 0",
+                  }}
+                >
+                  {item.role}
+                </p>
+                <p className="mono tag" style={{ fontSize: "0.95rem", margin: 0 }}>
+                  {item.duration}
+                </p>
+              </div>
             </div>
 
             <ul>
